@@ -3,8 +3,8 @@
 A computer vision project that turns your webcam into a touchless, polyphonic piano. Built with Python, OpenCV, and MediaPipe.
 
 ## 🎥 Demo
-![Project Screenshot](https://via.placeholder.com/800x400?text=Upload+Your+Screenshot+Here)
-*(Place a screenshot of your project here!)*
+https://github.com/G-Sham/Virtual-Air-Piano/blob/main/Screenshot%202025-11-22%20215146.png
+
 
 ## 🚀 Features
 * **Hand Tracking:** Uses Google's MediaPipe to track the Index Finger tip in real-time.
@@ -34,4 +34,5 @@ A computer vision project that turns your webcam into a touchless, polyphonic pi
 
 ## 📷 Setup
 * Ensure your room is well-lit.
+
 * If using a phone camera (DroidCam), update the camera index in `app.py` to `1`.
